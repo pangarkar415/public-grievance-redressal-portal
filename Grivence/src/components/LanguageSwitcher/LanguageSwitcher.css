@@ -1,0 +1,38 @@
+.lang-switcher {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 20px;
+  padding: 4px 10px 4px 8px;
+  transition: background 0.2s;
+}
+
+.lang-switcher:hover {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.lang-icon {
+  font-size: 15px;
+  line-height: 1;
+}
+
+.lang-select {
+  background: transparent;
+  border: none;
+  color: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  outline: none;
+  padding: 0;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.lang-select option {
+  background: #1e293b;
+  color: #f1f5f9;
+  font-size: 13px;
+}

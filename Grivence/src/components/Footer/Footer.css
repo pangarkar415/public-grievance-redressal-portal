@@ -1,0 +1,138 @@
+/* Public Grievance Portal – Footer (white + orange + green + purple) */
+.public-footer {
+  width: 100%;
+  background: #ffffff;
+  color: #1e293b;
+  border-top: 2px solid #e2e8f0;
+  padding: 2rem 1.5rem 1rem;
+  box-shadow: 0 -1px 3px rgba(0, 0, 0, 0.06);
+}
+
+.public-footer-top {
+  display: flex;
+  justify-content: center;
+  gap: 1.5rem;
+  padding-bottom: 1.5rem;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.public-footer-social {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  border-radius: 10px;
+  transition: background 0.2s, transform 0.2s;
+  overflow: hidden;
+}
+
+.public-footer-social-img {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+}
+
+.public-footer-social:hover {
+  color: #7c3aed;
+  background: rgba(124, 58, 237, 0.1);
+  transform: scale(1.1);
+}
+
+.public-footer-mid {
+  max-width: 80rem;
+  margin: 0 auto;
+  padding: 2rem 0;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 2rem;
+}
+
+.public-footer-col {
+  min-width: 180px;
+}
+
+.public-footer-about {
+  max-width: 320px;
+}
+
+.public-footer-brand {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin: 0 0 0.5rem 0;
+  color: #1e293b;
+}
+
+.public-footer-brand span {
+  color: #ea580c;
+}
+
+.public-footer-about p {
+  font-size: 0.9rem;
+  color: #64748b;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.public-footer-col h3 {
+  font-size: 0.85rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #7c3aed;
+  margin: 0 0 1rem 0;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid rgba(124, 58, 237, 0.2);
+}
+
+.public-footer-col a,
+.public-footer-col p {
+  display: block;
+  font-size: 0.9rem;
+  color: #64748b;
+  text-decoration: none;
+  margin-bottom: 0.5rem;
+  transition: color 0.2s;
+}
+
+.public-footer-col a:hover {
+  color: #22c55e;
+}
+
+.public-footer-icon {
+  margin-right: 0.5rem;
+  opacity: 0.9;
+}
+
+.public-footer-bottom {
+  max-width: 80rem;
+  margin: 0 auto;
+  padding-top: 1rem;
+  border-top: 1px solid #e2e8f0;
+  text-align: center;
+}
+
+.public-footer-bottom p {
+  margin: 0;
+  font-size: 0.85rem;
+  color: #94a3b8;
+}
+
+@media (max-width: 768px) {
+  .public-footer-mid {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .public-footer-about {
+    max-width: 100%;
+  }
+
+  .public-footer-col {
+    min-width: 100%;
+    text-align: center;
+  }
+}
