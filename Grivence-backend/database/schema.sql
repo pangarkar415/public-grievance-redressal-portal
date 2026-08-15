@@ -28,17 +28,23 @@ CREATE TABLE IF NOT EXISTS users (
 -- --------------------------------------------
 CREATE TABLE IF NOT EXISTS departments (
     department_id INT AUTO_INCREMENT PRIMARY KEY,
-    department_name VARCHAR(100) NOT NULL
+    department_name VARCHAR(100) NOT NULL,
+    description VARCHAR(200) NULL,
+    icon VARCHAR(50) NULL,
+    color_class VARCHAR(30) NULL
 );
 
--- Example departments (run after table creation)
-INSERT IGNORE INTO departments (department_name) VALUES
-('Water Supply'),
-('Road & Transport'),
-('Electricity'),
-('Sanitation'),
-('Health'),
-('Other');
+INSERT IGNORE INTO departments (department_name, description, icon, color_class) VALUES
+('Graffiti', 'Vandalism, tags, unwanted artwork', 'Paintbrush', 'color-red'),
+('Trash & Litter', 'Overflowing bins, illegal dumping, litter', 'Trash2', 'color-orange'),
+('Infrastructure', 'Potholes, broken sidewalks, damaged roads', 'Construction', 'color-yellow'),
+('Street Lighting', 'Broken lights, dark areas, safety concerns', 'Lightbulb', 'color-blue'),
+('Vegetation', 'Overgrown plants, dead trees, landscaping', 'TreePine', 'color-green'),
+('Traffic & Parking', 'Signage, parking violations, traffic flow', 'Car', 'color-purple'),
+('Public Safety', 'Suspicious activity, safety hazards', 'Shield', 'color-red'),
+('Noise Issues', 'Construction noise, loud neighbors, events', 'Volume2', 'color-indigo'),
+('Water & Drainage', 'Leaks, flooding, drainage problems', 'Droplet', 'color-cyan'),
+('Other', 'Issues not covered by other categories', 'MoreHorizontal', 'color-gray');
 
 ALTER TABLE users
   ADD CONSTRAINT fk_users_department

@@ -8,6 +8,9 @@ module.exports = (sequelize, DataTypes) => {
     {
       departmentId: { type: DataTypes.INTEGER, primaryKey: true, autoIncrement: true, field: "department_id" },
       departmentName: { type: DataTypes.STRING(100), allowNull: false, field: "department_name" },
+      description: { type: DataTypes.STRING(200), allowNull: true },
+      icon: { type: DataTypes.STRING(50), allowNull: true },
+      colorClass: { type: DataTypes.STRING(30), allowNull: true, field: "color_class" },
     },
     {
       sequelize,

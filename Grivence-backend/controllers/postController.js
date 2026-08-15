@@ -263,11 +263,17 @@ const explorePosts = async (req, res) => {
 
 const getDepartments = async (req, res) => {
   try {
-    const list = await Department.findAll({ order: [["departmentName", "ASC"]] });
+    const list = await Department.findAll({ order: [["departmentId", "ASC"]] });
     res.json(
       list.map((d) => {
         const p = d.get({ plain: true });
-        return { departmentId: p.departmentId, departmentName: p.departmentName };
+        return {
+          departmentId: p.departmentId,
+          departmentName: p.departmentName,
+          description: p.description || "",
+          icon: p.icon || "MoreHorizontal",
+          colorClass: p.colorClass || "",
+        };
       })
     );
   } catch (err) {

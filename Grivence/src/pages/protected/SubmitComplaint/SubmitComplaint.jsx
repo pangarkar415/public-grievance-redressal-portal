@@ -296,7 +296,9 @@ if (isEditMode && editComplaint?._id) {
                 categories={departments.map((d) => ({
                   id: String(d.departmentId ?? d.department_id),
                   name: d.departmentName ?? d.department_name ?? "—",
-                  description: "",
+                  description: d.description || "",
+                  icon: d.icon || "MoreHorizontal",
+                  colorClass: d.colorClass || "",
                 }))}
               />
             )}

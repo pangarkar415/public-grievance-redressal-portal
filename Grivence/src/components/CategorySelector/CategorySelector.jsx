@@ -94,7 +94,7 @@ const CategorySelector = ({ selectedCategory, onCategorySelect, error, categorie
       <div className="category-selector-summary">
         <Icon name="CheckCircle" size={20} />
         <span>
-          {t("complaint.category_selected")}{" "}
+          {t("dashboard.category_selected")}{" "}
           {categories.find((c) => c.id === selectedCategory)?.name}
         </span>
       </div>
